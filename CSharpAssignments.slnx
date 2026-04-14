@@ -1,0 +1,47 @@
+<Solution>
+  <Folder Name="/01-Student/">
+    <Project Path="01-Student/StudentApp.csproj" />
+  </Folder>
+  <Folder Name="/02-Car/">
+    <Project Path="02-Car/CarApp.csproj" />
+  </Folder>
+  <Folder Name="/03-Rectangle/">
+    <Project Path="03-Rectangle/RectangleApp.csproj" />
+  </Folder>
+  <Folder Name="/04-BankAccount/">
+    <Project Path="04-BankAccount/BankApp.csproj" />
+  </Folder>
+  <Folder Name="/05-Book/">
+    <Project Path="05-Book/BookApp.csproj" />
+  </Folder>
+  <Folder Name="/06-Employee/">
+    <Project Path="06-Employee/EmployeeApp.csproj" />
+  </Folder>
+  <Folder Name="/07-Circle/">
+    <Project Path="07-Circle/CircleApp.csproj" />
+  </Folder>
+  <Folder Name="/08-Library/">
+    <Project Path="08-Library/LibraryApp.csproj" />
+  </Folder>
+  <Folder Name="/09-Product/">
+    <Project Path="09-Product/ProductApp.csproj" />
+  </Folder>
+  <Folder Name="/10-Calculator/">
+    <Project Path="10-Calculator/CalculatorApp.csproj" />
+  </Folder>
+  <Folder Name="/11-StudentGrade/">
+    <Project Path="11-StudentGrade/GradeApp.csproj" />
+  </Folder>
+  <Folder Name="/12-BankTransfer/">
+    <Project Path="12-BankTransfer/TransferApp.csproj" />
+  </Folder>
+  <Folder Name="/13-ECommerce/">
+    <Project Path="13-ECommerce/CartApp.csproj" />
+  </Folder>
+  <Folder Name="/14-CourseRegistration/">
+    <Project Path="14-CourseRegistration/CourseApp.csproj" />
+  </Folder>
+  <Folder Name="/15-VehicleManagement/">
+    <Project Path="15-VehicleManagement/VehicleApp.csproj" />
+  </Folder>
+</Solution>

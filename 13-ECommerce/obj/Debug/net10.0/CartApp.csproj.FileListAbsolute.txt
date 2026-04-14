@@ -1,0 +1,15 @@
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\bin\Debug\net10.0\CartApp.exe
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\bin\Debug\net10.0\CartApp.deps.json
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\bin\Debug\net10.0\CartApp.runtimeconfig.json
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\bin\Debug\net10.0\CartApp.dll
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\bin\Debug\net10.0\CartApp.pdb
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\obj\Debug\net10.0\CartApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\obj\Debug\net10.0\CartApp.AssemblyInfoInputs.cache
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\obj\Debug\net10.0\CartApp.AssemblyInfo.cs
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\obj\Debug\net10.0\CartApp.csproj.CoreCompileInputs.cache
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\obj\Debug\net10.0\CartApp.sourcelink.json
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\obj\Debug\net10.0\CartApp.dll
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\obj\Debug\net10.0\refint\CartApp.dll
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\obj\Debug\net10.0\CartApp.pdb
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\obj\Debug\net10.0\CartApp.genruntimeconfig.cache
+C:\Users\DELL\desktop\CSharpAssignments\13-ECommerce\obj\Debug\net10.0\ref\CartApp.dll
